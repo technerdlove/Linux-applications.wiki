@@ -35,6 +35,8 @@ Databases are typically housed in a database server.
 
 [https://www.postgresql.org](https://www.postgresql.org)
 
+[Official Git Repository](https://git.postgresql.org/gitweb/?p=postgresql.git)
+
 ## PostgreSQL mailing lists
 
 Here are different mailing lists: [https://www.postgresql.org/list/](https://www.postgresql.org/list/)
