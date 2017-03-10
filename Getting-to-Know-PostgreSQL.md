@@ -32,7 +32,7 @@ Databases are typically housed in a database server.
 
 ### Make sure you download the most current version for your Linux distribution:  [https://www.postgresql.org/download/linux/redhat/](https://www.postgresql.org/download/linux/redhat/)
 
-## Here's the site
+## Official website
 
 Official PostgreSQL website: [https://www.postgresql.org](https://www.postgresql.org)
 
