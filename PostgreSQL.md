@@ -17,7 +17,7 @@ Relational database management systems are a key component of most web sites and
 They provide a structured way to store, organize, and access information. Take a look at the graphic at the top of this page to get a sense of how databases play a role in web server infrastructure. 
 Databases are typically housed in a database server.
 
-### [Advantages](https://www.postgresql.org/about/advantages/)
+### [Advantages of PostgreSQL](https://www.postgresql.org/about/advantages/)
 
 * standards-compliant 
 * advanced features like reliable transactions and concurrency without read locks
