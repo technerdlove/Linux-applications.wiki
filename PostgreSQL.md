@@ -2,16 +2,16 @@
 
 ![Web stack image](https://content-static.upwork.com/blog/uploads/sites/3/2015/05/27170038/Software-stack-reworked.png)
 
-## Here's what the thing does
+## Here's what PostgreSQL does
 
-**PostgreSQL**, **known colloquially known as Postgres**, is an object-relational database system that has the features of traditional proprietary database systems with enhancements to be found in next-generation DBMS systems. 
+PostgreSQL, **known colloquially known as Postgres**, is an object-relational database system that has the features of traditional proprietary database systems with enhancements to be found in next-generation DBMS systems. 
 PostgreSQL is free and the complete source code is available.
 
 Postgres is the best open-source version of the proprietary relational database and relational database management system, Microsoft SQLServer.  
 A database management system is simply software that is used to maintain databases.  
 You need both a database, and a way to control the database - that’s where the database management system comes in. 
 
-## Here's why you might want to do with it
+## Here's why you might want to do with PostgreSQL
 
 Relational database management systems are a key component of most web sites and applications. 
 They provide a structured way to store, organize, and access information. Take a look at the graphic at the top of this page to get a sense of how databases 
@@ -22,7 +22,6 @@ Databases are typically housed in a database server.
 * standards-compliant 
 * advanced features like reliable transactions and concurrency without read locks
 
-
 ### Here are all the features of Postgres: [https://www.postgresql.org/about/featurematrix/](https://www.postgresql.org/about/featurematrix/)
 
 
@@ -32,18 +31,18 @@ Databases are typically housed in a database server.
 
 ### Make sure you download the most current version for your Linux distribution:  [https://www.postgresql.org/download/linux/redhat/](https://www.postgresql.org/download/linux/redhat/)
 
-## Official website
+## Official PostgreSQL website
 
-Official PostgreSQL website: [https://www.postgresql.org](https://www.postgresql.org)
+[https://www.postgresql.org](https://www.postgresql.org)
 
-## The mailing list
+## PostgreSQL mailing lists
 
 Here are different mailing lists: [https://www.postgresql.org/list/](https://www.postgresql.org/list/)
 
 Subscribe to a mailing list here: [https://www.postgresql.org/community/lists/subscribe/](https://www.postgresql.org/community/lists/subscribe/)
 
 
-## Some relevant tutorials
+## Relevant PostgreSQL tutorials
 
 List of tutorials from PostgreSQL wiki: [https://wiki.postgresql.org/wiki/PostgreSQL_Tutorials](https://wiki.postgresql.org/wiki/PostgreSQL_Tutorials)
 
