@@ -30,11 +30,7 @@ Databases are typically housed in a database server.
 
 ### Here's how to use it with Python:  [https://www.fullstackpython.com/postgresql.html](https://www.fullstackpython.com/postgresql.html)
 
-### Make sure you download the most current version for your Linux distribution.  
-
-In CentOS7, here are the commands to install Postgres: 
-
-Here's the documentation for a Postgres download in Linux: [https://www.postgresql.org/download/linux/redhat/](https://www.postgresql.org/download/linux/redhat/)
+### Make sure you download the most current version for your Linux distribution:  [https://www.postgresql.org/download/linux/redhat/](https://www.postgresql.org/download/linux/redhat/)
 
 ## Here's the site
 
