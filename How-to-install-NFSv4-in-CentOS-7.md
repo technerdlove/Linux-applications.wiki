@@ -18,9 +18,9 @@ FROM https://www.centos.org/docs/5/html/Deployment_Guide-en-US/ch-nfs.html#s1-nf
 
 ***
 
-> YOU MUST BE ROOT TO EXECUTE - sudo su
+> YOU MUST BE ROOT TO EXECUTE - sudo su  
 
-> 1.Install the appropriate packages
+1.Install the appropriate packages
 
 > * nfs-utils contains the userspace server and client tools necessary to use the kernel's NFS abilities. 
 > * libnfsidmap is a library holding mulitiple methods of mapping names to id's and visa versa, mainly for NFSv4.
