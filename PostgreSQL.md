@@ -11,7 +11,7 @@ Postgres is the best open-source version of the proprietary relational database 
 A database management system is simply software that is used to maintain databases.  
 You need both a database, and a way to control the database - that’s where the database management system comes in. 
 
-## Here's why you might want to do with PostgreSQL
+## Here's what you might want to do with PostgreSQL
 
 Relational database management systems are a key component of most web sites and applications. 
 They provide a structured way to store, organize, and access information. Take a look at the graphic at the top of this page to get a sense of how databases play a role in web server infrastructure. 
